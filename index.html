@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Job Hunt</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Job Hunt">
+<meta name="theme-color" content="#1d6b57">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAFJklEQVR4nO3dUVIbMRBFUZHKNsK2wh7CclgE62Il+VCVinLSYM9Irfd67vkmsUa+7hkGbJ5+/fndgP/5sXsB0EUcCBEHQsSBEHEgRBwIEQdCxIEQcSBEHAgRB0LEgRBxIEQcCBEHQsSBEHEgRBwIEQdCxIEQcSBEHAgRB0LEgRBxIEQcCBEHQsSBEHEgRBwIEQdCxIHQz90L2Obj7f3+L35+fVm3EllP1/lkn4dq+NpFWikex8QgIoVDqRlHQhP/qldJqTi2NPGvMpUUiUMki88KJGIfh2AWn1knYhyHeBafmSbiehPMqIzmttrBb3KYbnTnNULMJod1Gc1t/TaTw2tbv2UxQjwmR7EymskRGcRhsY8H6B+Xehz6O3iG+NHpXnOIb9xcmpcgopPjUmU01eNVjENzp1YTPGq5OAT3KI3ascvFAR1aF6TJL507LwM1V5VAKI6c5+Dk1lsschaVOFZv+vTttlvwARJxLN3opbvsu/J7VH7fSsLm9odQ+y5jlv2TY8XObnnNlTmQYfO3spU2dMXj7p1JpU4r20/Sxc4yOyfH3E3cXsYwdyUbU9sWR9Uyuhp9VLh9rlZGp7mqh+yJ4yJveJ+4ti3Dw3tyKJfR6a/wCxvimPUicNn3WevMHx6uk8OljM5rtUN2HFPyd9zrKWtOHh6ukwMJ/OJwHBud3cpT4zg/Fe3298b59WeeWUr9bOWYL7bbvcWTnOLIvyc9vmbiQz+/vrj8ZC7vtKKzIx9v748u5sA/WSdtJTYXpAq3kq52+84mjinOP7s68yOBRxxSd5Cucx8vKY7tL7i5Cyh2OBGPyXHSiq3c3kcCgzhk36N28n/WP7MYxHHG6td37flRPA6ckRHHrpdXzuMWPjr1yaF/Yj5D/OjU48BGZePInPZVL0vLxoHziAMh4kCIOBAiDoSIAyHiQIg4ECobR+adafG74IeVjQPnqcdR9c50J350GXFU+uzHXY+y5XHVJwc2Kh7H6pdX1UvRziAO2d/jlf3N51kM4jhvRR+1Z0aXFMf2rZy7gGKHE/GYHFLvQJR6b+ZSHnHMcv553T4zMtnEofDxBwofA5EpLw6d19zz68ujiznwT9ZJW4nTxz59vL3P/fil8d9++zUTuYyN5hXHIjojQU3qNYfXBy2u4PVhmzYXpINvH3Yr94sDabLjuM4dpBtS9/Hu5Do5vPrwWu2wIY6r3UpSuH13jOvk6PT70F/hF/bE4f6X8e7k/ncOvSdHp9mH5qoesi2OGn+WN1LjTyrvnBxV+6hRRiv2s5X+rGzcTZ1Ap9h8zVHpx54rHnfvDwWffv35vfHhu0VPZ9rOuq8/Uuq0ciPhLFPsPHJDYnK09bs8PRG7BR+gEkfLehVavBNJoYwmFUdLn9J3Pgeaq0qgFUerfhb/lk4Zbfu3slAmF4fUSyeZ2rHLxdH09iiH4FErxtEkd2opzeOVuyC9Uf76VDOLTnRyDMp7d5740anH0eR38DD94zKIozns46Msjkj9muNGgUsQiyw6j8kxGO3sf3mt32xyDHYjxCuLzmxyDF577bXawXVyDOIjxDSLzj6OTjAR6yy6InF0IokUyKIrFcewpZIyTQw14xgSKqnXxFA8js/c39ac70Jx3HiolYvUcOO6ceBbrjfBkIA4ECIOhIgDIeJAiDgQIg6EiAMh4kCIOBAiDoSIAyHiQIg4ECIOhIgDIeJAiDgQIg6EiAMh4kCIOBAiDoSIAyHiQIg4ECIOhIgDIeJAiDgQIg6E/gJvBsUs7KigxQAAAABJRU5ErkJggg==">
+<style>
+:root{--bg:#f6f5f1;--card:#fff;--tx:#1d1d1b;--mut:#6b6a64;--bd:#e3e1da;--ac:#1d6b57;--acx:#fff;--warn:#b4491f;--soft:#e8f2ee;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161715;--card:#222320;--tx:#ecebe6;--mut:#9a9890;--bd:#34352f;--ac:#4fb597;--acx:#0f1f1a;--warn:#ee8a5e;--soft:#1f2c27;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161715;--card:#222320;--tx:#ecebe6;--mut:#9a9890;--bd:#34352f;--ac:#4fb597;--acx:#0f1f1a;--warn:#ee8a5e;--soft:#1f2c27;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;background-color:var(--bg)}
+main{max-width:560px;margin:0 auto;padding:14px 14px 90px}
+h1{font-size:20px;margin:4px 0 2px}h2{font-size:15px;margin:18px 0 8px;color:var(--mut);text-transform:uppercase;letter-spacing:.04em}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:12px 14px;margin-bottom:10px}
+.row{display:flex;gap:8px;align-items:center}.sp{justify-content:space-between}
+input,textarea,select{width:100%;font:inherit;color:var(--tx);background:var(--bg);border:1px solid var(--bd);border-radius:10px;padding:10px;margin:4px 0}
+textarea{min-height:70px;resize:vertical}
+button{font:inherit;border:0;border-radius:10px;padding:10px 14px;background:var(--ac);color:var(--acx);cursor:pointer;font-weight:600}
+button.g{background:var(--soft);color:var(--ac)}button.d{background:transparent;color:var(--warn);padding:6px}
+.mut{color:var(--mut);font-size:14px}.tag{display:inline-block;font-size:12px;padding:2px 8px;border-radius:99px;background:var(--soft);color:var(--ac);font-weight:600}
+.tag.w{background:transparent;border:1px solid var(--warn);color:var(--warn)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.stats div{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:10px;text-align:center}
+.stats b{display:block;font-size:22px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--bd);display:flex;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));gap:6px;z-index:5}
+nav button{flex:1;background:transparent;color:var(--mut)}nav button.on{background:var(--soft);color:var(--ac)}
+.item{cursor:pointer}.ai{white-space:pre-wrap;background:var(--soft);border-radius:12px;padding:12px;margin-top:8px;font-size:15px}
+.log{border-left:3px solid var(--bd);padding:2px 0 2px 10px;margin:8px 0}
+html{-webkit-text-size-adjust:100%}body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none;-webkit-user-select:none;user-select:none}input,textarea,select{-webkit-appearance:none;-webkit-user-select:text;user-select:text;font-size:16px}button{-webkit-appearance:none;min-height:44px}.ai{-webkit-user-select:text;user-select:text}
+</style>
+</head>
+<body>
+<main id="app"></main>
+<nav id="nav"></nav>
+<script>
+const KEY='jobhunt:v1';
+let S={goal:'',contacts:[],updates:[]},view='today',sel=null,search='',aiText={},dbDoc=null,sample=null,dl=null,saveT=null;
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const iso=d=>{const x=d||new Date();return x.getFullYear()+'-'+String(x.getMonth()+1).padStart(2,'0')+'-'+String(x.getDate()).padStart(2,'0')};
+const today=()=>iso();
+const days=(a,b)=>Math.round((new Date(b+'T00:00')-new Date(a+'T00:00'))/864e5);
+const addDays=n=>{const d=new Date();d.setDate(d.getDate()+n);return iso(d)};
+const uid=()=>Math.random().toString(36).slice(2,9);
+const STAT=['New','Contacted','Replied','Referred','Interview','Closed'];
+const fmt=d=>d?new Date(d+'T00:00').toLocaleDateString(undefined,{day:'numeric',month:'short'}):'—';
+const lastTouch=c=>c.logs.length?c.logs[0].d:null;
+const quiet=c=>{if(c.status==='Closed')return false;const l=lastTouch(c);return l?days(l,today())>=7:false};
+const isNew=c=>!c.logs.length&&c.status==='New';
+
+function load(){try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r))}catch(e){}}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
+async function copyText(t){
+  try{await navigator.clipboard.writeText(t);return true}catch(e){}
+  try{const ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();const ok=document.execCommand('copy');ta.remove();return ok}catch(e){return false}
+}
+function ctxFor(c){
+  return `Contact: ${c.name}, ${c.designation||''} at ${c.company||''}\nStatus: ${c.status}\nWho they are / why I contacted: ${c.desc||'n/a'}\nNext follow-up: ${c.next||'not set'}\nHistory (newest first):\n`+(c.logs.map(l=>`- ${l.d}: talked about: ${l.t} | next step: ${l.n||'none'}`).join('\n')||'- no conversations logged yet');
+}
+async function ask(key,prompt){
+  const ok=await copyText(prompt);
+  aiText[key]=ok?'Prompt copied ✓ Now open the Claude app (or any AI chat), paste it, and send.':'Could not copy automatically. Press and hold the text below, Select All, Copy:\n\n'+prompt;
+  render();
+}
+function prepContact(c){
+  ask('c'+c.id,`You are my job-search networking coach. My goal: ${S.goal||'(not set)'}.\n\n${ctxFor(c)}\n\nToday is ${today()}.\nGive me, concisely and in plain text with no markdown symbols:\n1) RECAP: what we discussed so far (2-3 lines)\n2) ASK NEXT: 3 specific questions/asks for my next follow-up\n3) DRAFT: a short, warm follow-up message (under 70 words) I can send\nIf nothing is logged yet, suggest a first outreach message instead.`);
+}
+function dailyCheckin(){
+  const lines=S.contacts.map(c=>`* ${c.name} (${c.designation||''}, ${c.company||''}) status=${c.status}, last touch=${lastTouch(c)||'never'}, next due=${c.next||'unset'}`).join('\n')||'(no contacts yet)';
+  const ups=S.updates.slice(0,8).map(u=>`- ${u.d}: ${u.t}`).join('\n')||'(none)';
+  ask('daily',`You are my personal job-search assistant. Goal: ${S.goal||'(not set)'}. Today is ${today()}.\n\nContacts:\n${lines}\n\nRecent job updates I logged:\n${ups}\n\nWrite a short daily check-in in plain text (no markdown symbols): 1) the top 3 people I should contact today and why, 2) anyone I have never contacted or who went quiet, 3) then ASK me 3 direct questions about my job-hunt progress (replies received, interviews, referrals, applications) so I can update you. Keep it under 180 words.`);
+}
+
+function render(){
+  const app=document.getElementById('app');
+  document.getElementById('nav').innerHTML=[['today','Today'],['contacts','Contacts'],['updates','Updates']].map(([k,l])=>`<button data-act="nav" data-v="${k}" class="${view===k&&!sel?'on':''}">${l}</button>`).join('');
+  app.innerHTML=sel?detail():view==='today'?todayV():view==='contacts'?contactsV():updatesV();
+}
+
+function todayV(){
+  const t=today(),cs=S.contacts.filter(c=>c.status!=='Closed');
+  const due=cs.filter(c=>c.next&&c.next<=t).sort((a,b)=>a.next.localeCompare(b.next));
+  const up=cs.filter(c=>c.next&&c.next>t).sort((a,b)=>a.next.localeCompare(b.next)).slice(0,5);
+  const q=cs.filter(c=>quiet(c)&&!due.includes(c));
+  const nw=cs.filter(c=>isNew(c)&&!due.includes(c));
+  const wk=S.contacts.filter(c=>c.logs.some(l=>days(l.d,t)<=7)).length;
+  const li=(c,x)=>`<div class="card item" data-act="open" data-id="${c.id}"><div class="row sp"><b>${esc(c.name)}</b>${x}</div><div class="mut">${esc(c.designation)} · ${esc(c.company)}</div></div>`;
+  return `<h1>Job Hunt Assistant</h1>
+  ${due.length?`<div class="card" style="border-color:var(--warn)"><b style="color:var(--warn)">🔔 ${due.length} follow-up${due.length>1?'s':''} due</b><div class="mut">${due.slice(0,3).map(c=>esc(c.name)).join(', ')}${due.length>3?' +'+(due.length-3)+' more':''}</div></div>`:(q.length||nw.length?`<div class="card"><b>📌 Check-in</b><div class="mut">${q.length?q.length+' gone quiet. ':''}${nw.length?nw.length+' not contacted yet.':''}</div></div>`:'')}
+  <div class="card"><div class="mut">My goal</div><textarea id="goal" placeholder="e.g. Product Manager role at a fintech, by March">${esc(S.goal)}</textarea></div>
+  <div class="stats"><div><b>${S.contacts.length}</b><span class="mut">Contacts</span></div><div><b>${wk}</b><span class="mut">Touched in 7d</span></div><div><b style="color:${due.length?'var(--warn)':'inherit'}">${due.length}</b><span class="mut">Due now</span></div></div>
+  <div class="row" style="margin-top:10px"><button data-act="daily" style="flex:1">Copy daily check-in prompt</button></div>
+  ${aiText.daily?`<div class="ai">${esc(aiText.daily)}</div>`:''}
+  <h2>Follow up now</h2>${due.map(c=>li(c,`<span class="tag w">${c.next<t?days(c.next,t)+'d overdue':'Today'}</span>`)).join('')||'<div class="mut">Nothing due. 🎉</div>'}
+  ${q.length?`<h2>Gone quiet (7+ days)</h2>${q.map(c=>li(c,`<span class="tag w">${days(lastTouch(c),t)}d silent</span>`)).join('')}`:''}
+  ${nw.length?`<h2>Not contacted yet</h2>${nw.slice(0,6).map(c=>li(c,'<span class="tag">New</span>')).join('')}`:''}
+  ${up.length?`<h2>Coming up</h2>${up.map(c=>li(c,`<span class="tag">${fmt(c.next)}</span>`)).join('')}`:''}
+  <h2>Backup (your data lives only on this phone)</h2>
+  <div class="card"><div class="mut" style="margin-bottom:8px">Tap Copy backup now and then, and paste it into Notes or WhatsApp-to-self. Use Restore if the app ever loses data.</div>
+  <div class="row"><button class="g" data-act="backup">Copy backup</button><button class="g" data-act="restore">Restore</button></div>
+  <textarea id="restore" placeholder="To restore: paste your backup here, then tap Restore"></textarea><div class="mut" id="bkmsg"></div></div>`;
+}
+
+function contactsV(){
+  const f=S.contacts.filter(c=>(c.name+c.company+c.designation+c.desc).toLowerCase().includes(search.toLowerCase()));
+  return `<h1>Contacts</h1>
+  <div class="card"><b>Add a contact</b>
+  <input id="n_name" placeholder="Name"><input id="n_co" placeholder="Company"><input id="n_role" placeholder="Designation">
+  <textarea id="n_desc" placeholder="Who are they, how you know them, why you're reaching out"></textarea>
+  <button data-act="add">Add contact</button></div>
+  <div class="card"><b>Bulk import</b><div class="mut">One per line: Name, Company, Designation</div>
+  <textarea id="bulk" placeholder="Asha Rao, Razorpay, Engineering Manager"></textarea><button class="g" data-act="bulk">Import</button></div>
+  <input id="search" placeholder="Search contacts" value="${esc(search)}">
+  ${f.map(c=>`<div class="card item" data-act="open" data-id="${c.id}"><div class="row sp"><b>${esc(c.name)}</b><span class="tag">${c.status}</span></div><div class="mut">${esc(c.designation)} · ${esc(c.company)}</div><div class="mut">Last: ${fmt(lastTouch(c))} · Next: ${fmt(c.next)}</div></div>`).join('')||'<div class="mut">No contacts yet.</div>'}`;
+}
+
+function detail(){
+  const c=S.contacts.find(x=>x.id===sel);if(!c){sel=null;return contactsV()}
+  return `<button class="g" data-act="back">← Back</button>
+  <h1 style="margin-top:12px">${esc(c.name)}</h1><div class="mut">${esc(c.designation)} · ${esc(c.company)}</div>
+  <div class="card"><div class="mut">About / why contacted</div><textarea data-f="desc" data-id="${c.id}">${esc(c.desc)}</textarea>
+  <div class="row"><div style="flex:1"><div class="mut">Status</div><select data-f="status" data-id="${c.id}">${STAT.map(s=>`<option${s===c.status?' selected':''}>${s}</option>`).join('')}</select></div>
+  <div style="flex:1"><div class="mut">Next follow-up</div><input type="date" data-f="next" data-id="${c.id}" value="${esc(c.next)}"></div></div>
+  <div class="row"><button class="g" data-act="snooze" data-d="3" data-id="${c.id}">+3 days</button><button class="g" data-act="snooze" data-d="7" data-id="${c.id}">+1 week</button></div></div>
+  <button data-act="prep" data-id="${c.id}" style="width:100%">Copy recap &amp; next-ask prompt</button>
+  ${aiText['c'+c.id]?`<div class="ai">${esc(aiText['c'+c.id])}</div>`:''}
+  <h2>Log a conversation</h2>
+  <div class="card"><textarea id="l_t" placeholder="What did you talk about?"></textarea><textarea id="l_n" placeholder="Next step / what to ask next time" style="min-height:50px"></textarea>
+  <div class="mut">Follow up in</div><div class="row"><button class="g" data-act="log" data-id="${c.id}" data-d="3">3 days</button><button class="g" data-act="log" data-id="${c.id}" data-d="7">1 week</button><button class="g" data-act="log" data-id="${c.id}" data-d="14">2 weeks</button></div></div>
+  <h2>History</h2>${c.logs.map(l=>`<div class="log"><div class="mut">${fmt(l.d)}</div><div>${esc(l.t)}</div>${l.n?`<div class="mut">Next: ${esc(l.n)}</div>`:''}</div>`).join('')||'<div class="mut">No conversations yet.</div>'}
+  <button class="d" data-act="del" data-id="${c.id}">Delete contact</button>`;
+}
+
+function updatesV(){
+  return `<h1>Job updates</h1><div class="mut">Tell your assistant what's happening: replies, referrals, applications, interviews, offers.</div>
+  <div class="card"><textarea id="u_t" placeholder="e.g. Asha referred me to the hiring manager"></textarea><button data-act="upd">Save update</button></div>
+  ${S.updates.map(u=>`<div class="log"><div class="mut">${fmt(u.d)}</div><div>${esc(u.t)}</div></div>`).join('')||'<div class="mut">No updates yet.</div>'}`;
+}
+
+const v=id=>(document.getElementById(id)||{}).value||'';
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id,c=S.contacts.find(x=>x.id===id);
+  if(a==='nav'){view=b.dataset.v;sel=null}
+  else if(a==='open')sel=id;
+  else if(a==='back')sel=null;
+  else if(a==='add'){const n=v('n_name').trim();if(!n)return;S.contacts.unshift({id:uid(),name:n,company:v('n_co'),designation:v('n_role'),desc:v('n_desc'),status:'New',next:addDays(1),logs:[]});save()}
+  else if(a==='bulk'){v('bulk').split('\n').forEach(l=>{const p=l.split(',').map(s=>s.trim());if(p[0])S.contacts.push({id:uid(),name:p[0],company:p[1]||'',designation:p[2]||'',desc:'',status:'New',next:addDays(1),logs:[]})});save()}
+  else if(a==='snooze'){c.next=addDays(+b.dataset.d);save()}
+  else if(a==='log'){const t=v('l_t').trim();if(!t)return;c.logs.unshift({d:today(),t,n:v('l_n').trim()});if(c.status==='New')c.status='Contacted';c.next=addDays(+b.dataset.d);save()}
+  else if(a==='del'){if(confirm('Delete this contact?')){S.contacts=S.contacts.filter(x=>x.id!==id);sel=null;save()}}
+  else if(a==='upd'){const t=v('u_t').trim();if(!t)return;S.updates.unshift({d:today(),t});save()}
+  else if(a==='prep'){prepContact(c);return}
+  else if(a==='daily'){dailyCheckin();return}
+  else if(a==='backup'){const ok=await copyText(JSON.stringify(S));const m=document.getElementById('bkmsg');if(m)m.textContent=ok?'Backup copied ✓ Paste it somewhere safe.':'Could not copy.';return}
+  else if(a==='restore'){try{const d=JSON.parse(v('restore'));if(!d||!Array.isArray(d.contacts))throw 0;if(confirm('Replace current data with this backup?')){S=Object.assign({goal:'',contacts:[],updates:[]},d);save()}else return}catch(err){const m=document.getElementById('bkmsg');if(m)m.textContent='That does not look like a valid backup.';return}}
+  render();
+});
+document.addEventListener('change',e=>{
+  const f=e.target.dataset.f;if(f){const c=S.contacts.find(x=>x.id===e.target.dataset.id);c[f]=e.target.value;save();render()}
+  if(e.target.id==='goal'){S.goal=e.target.value;save()}
+});
+document.addEventListener('input',e=>{
+  if(e.target.id==='search'){search=e.target.value;const p=e.target.selectionStart;render();const s=document.getElementById('search');s.focus();s.setSelectionRange(p,p)}
+  if(e.target.id==='goal'){S.goal=e.target.value;save()}
+});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+load();render();
+</script>
+</body>
+</html>
